@@ -1,5 +1,5 @@
--boss attack selection
--damage system
--uninterruptible attacks
--pathfinding
--animations
+* boss attack selection
+* damage system
+* uninterruptible attacks
+* pathfinding
+* animations
