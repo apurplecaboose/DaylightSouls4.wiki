@@ -1,6 +1,5 @@
 * Tick based input
 * Movement
-* Roll
 * Light Attack
 * Heavy Attack
 * Charge Attack
